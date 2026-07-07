@@ -1,0 +1,15 @@
+2026-07-07 18:08:04,852 | INFO | Exchange engine connected to testnet server.
+2026-07-07 18:08:04,853 | INFO | Preparing transmission: BUY 0.005 BTCUSDT via MARKET
+2026-07-07 18:08:10,247 | ERROR | Server Rejected Request [Code -2015]: Invalid API-key, IP, or permissions for action
+2026-07-07 18:08:47,251 | INFO | Exchange engine connected to testnet server.
+2026-07-07 18:08:47,252 | INFO | Preparing transmission: BUY 0.005 BTCUSDT via MARKET
+2026-07-07 18:08:48,232 | ERROR | Server Rejected Request [Code -2015]: Invalid API-key, IP, or permissions for action
+2026-07-07 18:10:30,464 | WARNING | API key lacks full access permissions. Switching to Local Mock Execution Mode.
+2026-07-07 18:10:30,464 | INFO | Preparing transmission: BUY 0.005 BTCUSDT via MARKET
+2026-07-07 18:10:30,680 | INFO | Mock Execution confirmed. Ticket ID: 1783428030680
+2026-07-07 18:28:58,485 | INFO | Connected to Binance Futures Testnet and Cloud Database.
+2026-07-07 18:28:58,486 | INFO | Dispatching live request: BUY 0.03 BTCUSDT via MARKET
+2026-07-07 18:28:59,811 | ERROR | API Error [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-07 18:36:53,639 | INFO | Connected to Binance Futures Testnet and Cloud Database.
+2026-07-07 18:36:53,640 | INFO | Dispatching live request: BUY 0.005 BTCUSDT via LIMIT
+2026-07-07 18:36:54,651 | ERROR | API Error [-2015]: Invalid API-key, IP, or permissions for action
